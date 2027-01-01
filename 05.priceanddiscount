@@ -1,0 +1,4 @@
+price = 100
+discount = 30
+last_price = price - discount
+print("Last Price:" last_price)
